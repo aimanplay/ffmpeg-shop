@@ -1,0 +1,91 @@
+{
+  "clips": [
+    {
+      "src": "assets/hook_messy_desk.mp4",
+      "in": 0,
+      "out": 3.0,
+      "duration_s": 3.0,
+      "focus_x": 0.5,
+      "focus_y": 0.5
+    },
+    {
+      "src": "assets/body_product_demo.mp4",
+      "in": 0,
+      "out": 12.0,
+      "duration_s": 12.0,
+      "focus_x": 0.55,
+      "focus_y": 0.45
+    },
+    {
+      "src": "assets/cta_unbox_close.mp4",
+      "in": 0,
+      "out": 3.0,
+      "duration_s": 3.0
+    }
+  ],
+  "audio": {
+    "voiceover": "assets/vo_en_us.wav",
+    "music": "assets/bgm_upbeat.mp3",
+    "music_volume_db": -18.0,
+    "duck": true,
+    "lufs": -14.0,
+    "tp": -1.0
+  },
+  "audio_sync": {
+    "target_audio_duration_s": 18.4,
+    "min_speed": 0.85,
+    "max_speed": 1.20
+  },
+  "captions": {
+    "srt": "assets/subs_en_us.srt",
+    "size": 22
+  },
+  "overlays": {
+    "price_tag": {
+      "orig": "$42.99",
+      "deal": "$29.99",
+      "badge": "30% OFF",
+      "position": "top-right",
+      "start": 1.5,
+      "end": 14.5
+    },
+    "social_proof": {
+      "rating": "4.9",
+      "reviews": "12,400+ Sold",
+      "label": "Verified Buyers",
+      "position": "top-left",
+      "start": 3.0,
+      "end": 10.0
+    },
+    "cta_endcard": {
+      "headline": "30% OFF Today Only",
+      "cta": "Tap Orange Cart Below",
+      "arrow": "auto",
+      "start": 14.5,
+      "end": 18.4
+    }
+  },
+  "outputs": [
+    {
+      "platform": "tiktok-shop",
+      "output": "out/MGDK01_en-US_tiktok-shop.mp4",
+      "fit": "crop",
+      "focus_x": 0.5,
+      "focus_y": 0.5
+    },
+    {
+      "platform": "meta-ads-4x5",
+      "output": "out/MGDK01_en-US_meta-ads-4x5.mp4",
+      "fit": "crop",
+      "focus_x": 0.5,
+      "focus_y": 0.5
+    },
+    {
+      "platform": "shopee-card",
+      "output": "out/MGDK01_en-US_shopee-card.mp4",
+      "fit": "crop",
+      "focus_x": 0.5,
+      "focus_y": 0.5
+    }
+  ]
+}

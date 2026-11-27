@@ -1,0 +1,5 @@
+sku_id,locale,platform,hook_id,hook_src,hook_dur_s,body_id,body_src,body_dur_s,cta_id,orig_price,deal_price,badge,cta_headline,cta_text,voiceover,voiceover_dur_s,srt,music,font_file
+MGDK01,en-US,tiktok-shop,H1,assets/hook_messy_desk.mp4,3.0,B1,assets/body_product_demo.mp4,12.0,C1,$42.99,$29.99,30% OFF,30% OFF Today Only,Tap Orange Cart Below,assets/vo_en_us.wav,15.2,assets/subs_en_us.srt,assets/bgm_upbeat.mp3,
+MGDK01,en-GB,tiktok-shop,H1,assets/hook_messy_desk.mp4,3.0,B1,assets/body_product_demo.mp4,12.0,C1,£34.99,£24.99,28% OFF,UK Flash Deal,Tap Basket Below,assets/vo_en_gb.wav,15.6,assets/subs_en_gb.srt,assets/bgm_upbeat.mp3,
+MGDK01,en-US,amazon-sbv,H2,assets/hook_travel_pack.mp4,3.0,B1,assets/body_product_demo.mp4,12.0,C2,,,,Foldable 3-in-1 Magnetic Dock,Learn More on Amazon,assets/vo_amz_us.wav,16.0,assets/subs_amz_us.srt,assets/bgm_upbeat.mp3,
+MGDK01,th-TH,shopee-card,H1,assets/hook_messy_desk.mp4,3.0,B1,assets/body_product_demo.mp4,12.0,C1,฿1490,฿990,ลด 33%,ส่งฟรีวันนี้,กดสั่งซื้อเลย,assets/vo_th.wav,18.8,assets/subs_th.srt,assets/bgm_upbeat.mp3,/System/Library/Fonts/Supplemental/Thonburi.ttc

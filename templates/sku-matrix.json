@@ -1,0 +1,100 @@
+{
+  "sku_id": "MGDK01",
+  "platforms": [
+    "tiktok-shop",
+    "meta-ads-4x5"
+  ],
+  "music": "assets/bgm_upbeat.mp3",
+  "music_volume_db": -18.0,
+  "min_sync_speed": 0.85,
+  "max_sync_speed": 1.20,
+  "logo": {
+    "image": "assets/brand_logo.png",
+    "position": "top-left",
+    "scale": 140
+  },
+  "hooks": [
+    {
+      "id": "H1",
+      "title": "Tangled Cables Everywhere?",
+      "src": "assets/hook_messy_desk.mp4",
+      "in": 0,
+      "out": 3.0,
+      "duration_s": 3.0,
+      "focus_x": 0.5,
+      "focus_y": 0.5
+    },
+    {
+      "id": "H2",
+      "title": "3 Chargers -> 1 Pocket Dock",
+      "src": "assets/hook_travel_pack.mp4",
+      "in": 0.5,
+      "out": 3.5,
+      "duration_s": 3.0,
+      "focus_x": 0.5,
+      "focus_y": 0.5
+    }
+  ],
+  "bodies": [
+    {
+      "id": "B1",
+      "src": "assets/body_product_demo.mp4",
+      "in": 0,
+      "out": 12.0,
+      "duration_s": 12.0,
+      "focus_x": 0.5,
+      "focus_y": 0.45
+    }
+  ],
+  "ctas": [
+    {
+      "id": "C1",
+      "src": "assets/cta_unbox_close.mp4",
+      "in": 0,
+      "out": 3.0,
+      "duration_s": 3.0,
+      "headline": "30% OFF Today Only",
+      "cta_text": "Tap Orange Cart Below"
+    }
+  ],
+  "locales": [
+    {
+      "locale": "en-US",
+      "orig_price": "$42.99",
+      "deal_price": "$29.99",
+      "badge": "30% OFF",
+      "social_proof": {
+        "rating": "4.9",
+        "reviews": "12,400+ Sold",
+        "label": "US Verified Buyers",
+        "position": "top-left",
+        "start": 3.0,
+        "end": 9.0
+      },
+      "cta_headline": "Limited Time 30% OFF",
+      "cta_text": "Tap Orange Cart Below",
+      "voiceover": "assets/vo_en_us.wav",
+      "voiceover_duration_s": 17.8,
+      "srt": "assets/subs_en_us.srt"
+    },
+    {
+      "locale": "es-MX",
+      "orig_price": "$749 MXN",
+      "deal_price": "$499 MXN",
+      "badge": "33% DTO",
+      "social_proof": {
+        "rating": "4.9",
+        "reviews": "12,400+ Vendidos",
+        "label": "Compradores Verificados",
+        "position": "top-left",
+        "start": 3.0,
+        "end": 9.0
+      },
+      "cta_headline": "33% de Descuento Hoy",
+      "cta_text": "Toca el Carrito Abajo",
+      "voiceover": "assets/vo_es_mx.wav",
+      "voiceover_duration_s": 21.5,
+      "srt": "assets/subs_es_mx.srt"
+    }
+  ]
+}
